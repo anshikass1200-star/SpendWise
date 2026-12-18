@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise | Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h1>SpendWise</h1>
+            <p class="subtitle">Manage your money smarter.</p>
+
+            <h2 id="form-title">Welcome Back!</h2>
+
+            <form id="auth-form">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your name"
+                    hidden
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <button type="submit" id="submit-btn">Login</button>
+            </form>
+
+            <p id="message"></p>
+
+            <p class="switch-text">
+                Don't have an account?
+                <a href="#" id="toggle-form">Sign up</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
